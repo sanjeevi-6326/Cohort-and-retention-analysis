@@ -1,0 +1,13 @@
+📉 Cohort and Retention Analysis
+
+I built a monthly cohort retention table from sample order data using SQL and Python.
+
+🔹 Month 1: 55% of customers returned
+🔹 Month 3: 34%
+🔹 Month 6: 12%
+
+My takeaway: a total sales number can hide how many customers never come back. Cohorts show it.
+
+GitHub: [your repo link]
+
+#SQL #CohortAnalysis #Retention #DataAnalytics #BTech #AIandDS #LearningInPublic
